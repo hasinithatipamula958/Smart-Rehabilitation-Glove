@@ -27,3 +27,8 @@ An adaptive, closed-loop wearable rehabilitation orthosis built around a **See â
 1. **Install dependencies:**
    ```bash
    pip install -r requirements.txt
+   
+## Hardware Simulation (Wokwi)
+1. Open [wokwi.com](https://wokwi.com) and start a **Raspberry Pi Pico (MicroPython)** project.
+2. Paste `firmware/diagram.json` into Wokwi's `diagram.json` tab and `firmware/main.py` into `main.py`.
+3. Click **Start Simulation (`â–¶`)** to test sensor thresholds, pre-shaping angles, and automatic safety cutoffs.
