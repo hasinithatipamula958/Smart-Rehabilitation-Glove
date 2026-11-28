@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "author": "Hasini Thatipamula",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-pi-pico",
+      "id": "pico",
+      "top": -31.95,
+      "left": 22.8,
+      "attrs": { "env": "micropython-20260406-v1.28.0" }
+    },
+    { "type": "wokwi-potentiometer", "id": "pot1", "top": -30.1, "left": -153.8, "attrs": {} },
+    { "type": "wokwi-potentiometer", "id": "pot2", "top": -68.5, "left": -67.4, "attrs": {} },
+    {
+      "type": "wokwi-slide-potentiometer",
+      "id": "pot3",
+      "top": -28.8,
+      "left": 76,
+      "rotate": 90,
+      "attrs": { "travelLength": "30" }
+    },
+    { "type": "wokwi-mpu6050", "id": "imu1", "top": 71.02, "left": -141.68, "attrs": {} },
+    { "type": "wokwi-servo", "id": "servo1", "top": 180.4, "left": 67.2, "attrs": {} },
+    { "type": "wokwi-servo", "id": "servo2", "top": 170.8, "left": -153.6, "attrs": {} }
+  ],
+  "connections": [
+    [ "pot2:SIG", "pico:GP26", "green", [ "v0" ] ],
+    [ "pot1:SIG", "pico:GP27", "green", [ "v0" ] ],
+    [ "pot3:SIG", "pico:GP28", "green", [ "v0" ] ],
+    [ "imu1:SDA", "pico:GP0", "green", [ "v0" ] ],
+    [ "imu1:SCL", "pico:GP1", "green", [ "v0" ] ],
+    [ "servo2:PWM", "pico:GP14", "green", [ "h0" ] ],
+    [ "servo1:PWM", "pico:GP15", "green", [ "h0" ] ],
+    [ "pot1:VCC", "pico:3V3", "red", [ "v0" ] ],
+    [ "pot2:VCC", "pico:3V3", "red", [ "v0" ] ],
+    [ "imu1:VCC", "pico:3V3", "red", [ "v0" ] ],
+    [ "servo2:V+", "pico:VBUS", "red", [ "h0" ] ],
+    [ "servo1:V+", "pico:VBUS", "red", [ "h0" ] ],
+    [ "pot3:VCC", "pico:3V3", "red", [ "v0" ] ],
+    [ "pot3:GND", "pico:GND.8", "black", [ "v0" ] ],
+    [ "servo1:GND", "pico:GND.5", "black", [ "h0" ] ],
+    [ "servo2:GND", "pico:GND.4", "black", [ "h0" ] ],
+    [ "imu1:GND", "pico:GND.3", "black", [ "v0" ] ],
+    [ "pot1:GND", "pico:GND.2", "black", [ "v0" ] ],
+    [ "pot2:GND", "pico:GND.1", "black", [ "v0" ] ]
+  ],
+  "dependencies": {}
+}
