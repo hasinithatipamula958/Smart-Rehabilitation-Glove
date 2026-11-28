@@ -1,0 +1,14 @@
+# Ignore large model weights and datasets
+*.pth
+*.pt
+objects_rebuilt_v2/
+
+# Ignore Python cache and virtual environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Ignore OS junk
+.DS_Store
+Thumbs.db
